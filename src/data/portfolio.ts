@@ -72,8 +72,8 @@ export const portfolioData = {
 
     contact: {
         email: "hprajapati1606@gmail.com",
-        github: "https://github.com/hprajapati1606",
-        linkedin: "https://www.linkedin.com/in/HiteshPrajapati",
+        github: "https://github.com/hprajapati1606-ux",
+        linkedin: "https://www.linkedin.com/in/hitesh-prajapati-7439642b1/",
         location: "Ahmedabad",
     },
 
