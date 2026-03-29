@@ -31,6 +31,17 @@ export const portfolioData = {
 
     projects: [
         {
+            name: "DevOps Utility Hub",
+            description: "DevOps Utility Hub is a comprehensive, open-source collection of 12+ essential tools tailored for DevOps engineers, sysadmins, and developers.",
+            duration: "2026",
+            details: [
+                "Built with pure HTML, CSS, and JavaScript with everything running completely in the browser",
+                "Ensured zero backend involvement for 100% privacy and instant results",
+                "Created tailored utilities to assist DevOps engineers, sysadmins, and developers in daily tasks"
+            ],
+            tools: ["HTML", "CSS", "JavaScript"],
+        },
+        {
             name: "Inventory Management System",
             description: "Built a web-based inventory management system using React.js and Node.js to manage products, stock levels, and inventory records with real-time tracking capabilities.",
             duration: "Dec 2025 - Jan 2026",
